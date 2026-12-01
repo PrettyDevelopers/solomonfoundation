@@ -43,7 +43,7 @@ HTTPS: if the site sits behind Cloudflare, use Cloudflare "Always Use HTTPS" rat
 
 ## Deploying changes
 
-- CSS and JS are cached for a year. When you change `site.css` or `site.js`, bump `?v=1` to `?v=2` in the `<link>`/`<script>` tags of every HTML page.
+- CSS and JS are cached for a year. When you change `site.css` or `site.js`, bump the `?v=` number (currently `?v=2`) in the `<link>`/`<script>` tags of every HTML page.
 - HTML is cached for 5 minutes.
 - Update `<lastmod>` in `sitemap.xml` when page content changes.
 

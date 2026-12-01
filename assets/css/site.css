@@ -81,9 +81,11 @@ body{margin:0;-webkit-font-smoothing:antialiased}
 @keyframes sfMenu{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 @media (max-width:960px){.nav-desk{display:none !important}.burger{display:inline-flex}}
 
-.hdr{transition:background-color .45s var(--ease),border-color .45s var(--ease),--hdr-ink .45s var(--ease)}
+.hdr{transition:border-color .45s var(--ease),--hdr-ink .45s var(--ease)}
 .hdr .logo-w,.hdr .logo-c{transition:opacity .45s var(--ease)}
-.hdr.is-scrolled{--hdr-ink:var(--ink);background:rgba(255,255,255,.94);border-bottom-color:var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hdr::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,0);transition:background-color .45s var(--ease)}
+.hdr.is-scrolled{--hdr-ink:var(--ink);border-bottom-color:var(--line)}
+.hdr.is-scrolled::before{background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .hdr.is-scrolled .logo-c{opacity:1}.hdr.is-scrolled .logo-w{opacity:0}
 
 /* ---------- hero ---------- */
