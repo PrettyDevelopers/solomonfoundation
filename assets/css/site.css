@@ -32,7 +32,7 @@ body{margin:0;-webkit-font-smoothing:antialiased}
 /* ---------- layout ---------- */
 .wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:clamp(20px,4vw,56px);padding-right:clamp(20px,4vw,56px);box-sizing:border-box}
 .grain{position:relative;isolation:isolate}
-.grain::after{content:"";position:absolute;inset:0;background:url(/assets/img/grain.png);opacity:.55;pointer-events:none;z-index:-1;mix-blend-mode:overlay}
+.grain::after{content:"";position:absolute;inset:0;background:url(../img/grain.png);opacity:.55;pointer-events:none;z-index:-1;mix-blend-mode:overlay}
 
 /* ---------- buttons ---------- */
 .btn{position:relative;display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 8px 0 26px;border-radius:999px;font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:15px;letter-spacing:.01em;text-decoration:none;overflow:hidden;isolation:isolate;box-sizing:border-box;transition:color .45s var(--ease)}
